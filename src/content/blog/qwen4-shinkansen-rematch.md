@@ -20,6 +20,17 @@ The Shinkansen is a two-car consist: an engine with a bezier-curved nose, and a 
 
 Then the set dressing: a station house with a gable roof, glowing windows, a clock above the door, and a canvas-painted sign reading ふじえき / FUJI STA. Lamp posts. A bench. Instanced sakura trees with per-instance blossom colors, placed by a seeded RNG so the scene is deterministic. A hundred instanced petals fluttering down on sine-driven physics, recycled at the treetops. ACES tone mapping, soft shadows, clouds orbiting the island. An auto-rotating camera, like a model railroad display you can't stop looking at.
 
+![Qwen4 render](/images/bench-qwen4.png)
+*Qwen4: "Mini Fuji Station." No harness flags, no probe score. Just the picture.*
+
+For reference, here's what last month's "score 100" runs looked like:
+
+![IQ3_XXS render](/images/bench-iq3-xxs.png)
+*IQ3_XXS, November: 148 meshes, technically perfect.*
+
+![Q2_0 render](/images/bench-q2-0.png)
+*Q2_0, November: 226 meshes, 6,629 distinct colors, visually flat.*
+
 ## The Part Where It Fails the Test
 
 Here's the kicker. The original harness checks for a `render-ok` flag, the scene exposed on `window`, named objects in the camera frustum, and a few other boxes. Qwen4 set none of them. It wrote a beautiful scene and ignored the answer sheet entirely.
