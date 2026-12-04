@@ -3,10 +3,10 @@ title: "Qwen4 Re-Ran the Shinkansen Test and Aced It By Ignoring the Rules"
 date: 2026-12-04
 description: "Last month's local models scored 100 on my render harness and still looked like PS1 demos. Qwen4 skipped the harness contract entirely and built a floating island station in sakura season anyway."
 tags: ["ai", "local-llm", "benchmarks", "ai-assisted"]
-revisions: 3
+revisions: 4
 ---
 
-> **Revision counter:** I asked AI to fix this post **3 times** before it got the details right. Peak AI experience.
+> **Revision counter:** I asked AI to fix this post **4 times** before it got the details right. Peak AI experience.
 
 Last month I [made local models build a Shinkansen](/blog/local-model-benchmark-shinkansen/) before trusting them. Two quants of the same ~70 GB model, one harness, one prompt: Three.js, sakura season, Mount Fuji, must expose `render-ok` and the scene on `window` so a headless probe can verify the picture. Both scored 100. Both frames looked, and I quote my past self, "like a PS1 demo."
 
@@ -43,4 +43,4 @@ The station is called Fuji Station. The train is parked. The petals keep falling
 
 *Mood:*
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/6pxjskMHpE4QBmxoOX6O5H?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0qwIyzd41tSCD8q3yGB9WH?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
