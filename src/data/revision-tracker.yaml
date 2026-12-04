@@ -28,5 +28,5 @@
 
 - slug: qwen4-shinkansen-rematch
   title: "Qwen4 Re-Ran the Shinkansen Test and Aced It By Ignoring the Rules"
-  revisions: 0
-  notes: "First draft — no fixes yet"
+  revisions: 1
+  notes: "'Fails the test' framing was wrong — the only test is how the render looks, harness flags don't matter; also Claude → AI in counter"
