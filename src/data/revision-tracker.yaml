@@ -28,5 +28,5 @@
 
 - slug: qwen4-shinkansen-rematch
   title: "Qwen4 Re-Ran the Shinkansen Test and Aced It By Ignoring the Rules"
-  revisions: 2
-  notes: "'Fails the test' framing was wrong — only test is how the render looks; removed the meta section (model talking about itself)"
+  revisions: 3
+  notes: "'Fails the test' framing was wrong; removed meta section; forgot the mood track (Justice — Pusher) until reminded"
