@@ -3,10 +3,10 @@ title: "Qwen4 Re-Ran the Shinkansen Test and Aced It By Ignoring the Rules"
 date: 2026-12-04
 description: "Last month's local models scored 100 on my render harness and still looked like PS1 demos. Qwen4 skipped the harness contract entirely and built a floating island station in sakura season anyway."
 tags: ["ai", "local-llm", "benchmarks", "ai-assisted"]
-revisions: 4
+revisions: 5
 ---
 
-> **Revision counter:** I asked AI to fix this post **4 times** before it got the details right. Peak AI experience.
+> **Revision counter:** I asked AI to fix this post **5 times** before it got the details right. Peak AI experience.
 
 Last month I [made local models build a Shinkansen](/blog/local-model-benchmark-shinkansen/) before trusting them. Two quants of the same ~70 GB model, one harness, one prompt: Three.js, sakura season, Mount Fuji, must expose `render-ok` and the scene on `window` so a headless probe can verify the picture. Both scored 100. Both frames looked, and I quote my past self, "like a PS1 demo."
 
@@ -38,6 +38,11 @@ Qwen4 set none of the old harness flags. No `render-ok`, no `window.scene`, none
 The only test is how it looks. Open the page, see the train, see Fuji, see the petals falling. That's the benchmark. Qwen4 passes it the same way it passes everything else: by not needing a test.
 
 The station is called Fuji Station. The train is parked. The petals keep falling in a loop, forever, whether anyone's watching or not. Honestly, same energy as me at 3am.
+
+The mood track demanded a companion piece: a simple recreate of a night room from the film — futon, standing fan, balcony open to the city lights, hat left on the floor. The train is parked. The room is already tidied up.
+
+![Only Yesterday night room](/images/omohide-night-room.png)
+*おもちでぽろぽろ — a little diorama of the Only Yesterday night room.*
 
 ---
 
